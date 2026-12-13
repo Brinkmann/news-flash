@@ -1,35 +1,47 @@
-Cyber attacks continue to hit New Zealand, with the Reserve Bank, Crown Law and now the Ministry of Business all affected within days of each other.
+A magnitude cyber threat has escalated into what the National Cyber Security Centre now calls a daily occurrence, while three people have died in a house fire in Hamilton's Glenview.
 
 New Zealand.
 
-Crown Law has confirmed it was hacked late last month, an incident it says was promptly contained, while a government chatbot run by the Ministry of Business and Innovation was found redirecting users to a gambling site, the second such hijacking of an official site in a week. The National Cyber Security Centre says it is now handling one artificial intelligence related cyber attack daily, a pace it describes as escalating since November, and the Reserve Bank is advising people to consider a second bank as a precaution. Police have arrested a Moroccan national over the ManageMyHealth cyber attack, saying the group responsible has effectively been shut down. Separately, Woolworths' online shopping remains unavailable after its cyber attack, though customers can now redeem Everyday Rewards vouchers in store, with one estimate putting the financial cost to the chain at around one hundred and forty five million dollars.
+Three people were found dead after a house fire in Hamilton's Glenview suburb overnight. Four fire trucks attended, alongside police and ambulance staff. Police are praising members of the public who tried to help those trapped inside. The Hamilton mayor called it a real tragedy, particularly close to Christmas.
 
-Three fires fanned by strong winds are burning west of Hastings in Havelock North, with two people seriously injured and crews from four centres called in after a large house fire went to a second alarm. One person has died after a crash near Paeroa, and another was seriously injured in a separate crash on State Highway two near Pokeno. A third tropical cyclone has formed in the South Pacific, Cyclone Yani, now a category one storm strengthening near Tokelau. Flood warnings remain in place in Southland after this week's heavy rain, with authorities urging caution around rivers.
+The National Cyber Security Centre says it is now handling one artificial intelligence related cyber attack every day, a pace that has escalated since November. The Reserve Bank has stood up a second website after being targeted, and is advising New Zealanders to consider holding accounts with more than one bank as a precaution. Woolworths' online shopping outage could cost the chain around one hundred and forty five million dollars, according to one investment estimate, and a disability advocate says the company is not doing enough for disabled customers affected by the outage.
 
-Coalition talks continue in Wellington. New analysis shows Christopher Luxon's rule-out of working with The Opportunities Party triggered its biggest membership spike of the year, as the party emerges as a likely lynchpin in forming a government. The Audit Office has told the Social Investment Agency, set up in 2024 to target vulnerable households using government data, to improve its transparency and planning.
+A person has died following a motorcycle crash at Manfeild Stadium in Feilding, during the Suzuki International Series. Organisers cancelled the remainder of the day's racing after the incident.
 
-Bay of Plenty. Western Bay of Plenty's Māori wards decision prompted councillor Alan Kurtovich to quit, triggering a byelection, which he says was the right call despite the cost. Police are investigating damage to Tāneatua Police Station, where several windows were smashed and a fire lit inside just after midnight.
+The National Erebus Memorial has been unveiled in Christchurch, honouring the two hundred and fifty seven people killed when Air New Zealand Flight TE901 crashed in Antarctica in 1979. The memorial opened to the public at four o'clock Sunday afternoon, giving families a permanent place of remembrance after decades of private grief.
+
+The Audit Office has told the Social Investment Agency, set up in 2024 to target vulnerable households using government data, to improve its transparency and planning. Separately, Oranga Tamariki is getting slower at responding to the most serious reports of child abuse, its latest annual report describing a workforce under pressure.
+
+Bay of Plenty. A man who stabbed a friend to death after a party has had his manslaughter sentence reduced, with Dallas Hohua now facing as little as two years. Western Bay of Plenty's Māori wards byelection, triggered by councillor Alan Kurtovich's resignation, remains underway after he said quitting was the right call despite the cost.
 
 World.
 
-Russia and Ukraine have signalled support for Trump brokered ceasefires over Christmas and New Year, after separate calls between Putin, Zelensky and Trump to discuss a prisoner swap. It follows strikes that killed twenty nine people in Ukraine this week, including an attack on buses that Zelensky called insane. Rwanda backed rebels have entered Congo's city of Goma, with gunfire and shelling reported and United Nations officials estimating more than one million displaced people are now trapped inside. One person was killed in a targeted attack on a Muslim community at a Milwaukee mosque, with the nineteen year old suspect, who wore body armour marked with a swastika, fatally shot by an armed bystander. The United States Senate has passed a stopgap bill funding federal agencies through March, averting a shutdown hours before the deadline, with the bill now sent to President Trump for signature.
+Belgium's prime minister Bart De Wever has resigned after months of failed budget negotiations. Russia and Ukraine have signalled support for Trump brokered ceasefires over Christmas and New Year, following separate calls between Putin, Zelensky and Trump about a prisoner swap. A gas explosion in Barič near Belgrade has displaced thousands, with three days of national mourning declared in Serbia and volunteers distributing mattresses and food to those evacuated.
+
+Thousands rallied across the United States, including more than one hundred events in at least eighty four cities, demanding accountability after the killing of Chinese immigrant Jacky Liang. One person was killed in a targeted attack on a Muslim community at a Milwaukee mosque, the nineteen year old suspect wearing body armour marked with a swastika before being fatally shot by an armed bystander.
 
 Technology.
 
-Ryanair and Jet2 have disclosed a data breach affecting about five hundred and seventy five thousand passengers between them, with Jet2 saying seventy five thousand customers had limited personal data exposed. A security researcher says passport and visa details belonging to Harry and Meghan and several former prime ministers appear to have been exposed after flaws were found across six countries' immigration systems, allowing access to millions of records. Nvidia chief executive Jensen Huang told United States lawmakers he was unsure if he held security clearance, testimony that has angered legislators days after he admitted the firm's AI chips were smuggled into China. Oil prices have fallen to their lowest level in about four months, with Brent crude trading between eighty two and eighty five US dollars a barrel, as hopes grow for easing Middle East tensions, a relief for holiday drivers heading into Christmas.
+A security researcher, Eaton Zveare, says he exposed passport and visa details belonging to Harry and Meghan and several former prime ministers, after finding flaws across six countries' immigration systems that allowed access to millions of records. Data belonging to one point seven million passengers was stolen in a hack of Singapore's Changi Airport, with the airport warning travellers to watch for scam calls and emails. Oil prices have fallen to their lowest level in about four months, Brent crude trading between eighty two and eighty five US dollars a barrel, on hopes of easing Middle East tensions, a relief for drivers heading into the Christmas break.
 
 Sport.
 
-Boxing. Anthony Joshua beat Tyson Fury by majority decision in Cardiff to become a three time heavyweight world champion, in a fight that drew boos from fans. It closes out British boxing's defining modern rivalry.
+Cricket. Australia's captain held the Black Caps at bay on day five in Perth, as the first test moved toward a result. Australian spinner Corey Rocchiccioli is set to miss the second test in Adelaide after scans revealed a serious finger injury, raising doubts over the rest of his series.
 
-Cricket. Australia erased their deficit against the Black Caps on day three in Perth, after New Zealand had cut into the gap the previous day. The White Ferns beat Bangladesh in Nelson, posting one hundred and sixty nine for three before restricting Bangladesh to one hundred and four for seven, sealing the T20 series.
+Triathlon. Hayden Wilde won the T100 race in Qatar, running a sub fifteen minute final five kilometres to claim back to back titles, a season ending performance for the New Zealand triathlon star.
 
-Football. Auckland FC lost to Sydney FC at Go Media Stadium, undone by a headed own goal from Logan Rogerson, their second defeat in seven games.
+Skiing. Fin Melville Ives, twenty, won the Freeski Halfpipe World Cup in China, ahead of Americans Matthew Labaugh and Hunter Hess.
 
-Rugby. Former All Black Akira Ioane has been suspended indefinitely by his Japanese club after footage appeared to show him striking another man. Netball New Zealand has confirmed its elite domestic league will launch in a new format in 2027, after a seven figure donation from businessman Andrew Barnes saved the competition. Mystics coach Tia Winikerei now faces rebuilding her side while also coaching Samoa.
+Basketball. Tauranga Whai clinched their third straight Tauihi basketball title, beating Mainland Pouākai ninety four to eighty one in the Christchurch decider.
+
+Football. Champions Auckland FC lost again in the A-League, beaten by Sydney FC, their second defeat in seven games. Phoenix women dropped points in Canberra.
+
+Boxing. Anthony Joshua beat Tyson Fury by majority decision in Cardiff, ending the pair's rivalry as a defining moment for British heavyweight boxing.
+
+Rugby. Former All Black Akira Ioane remains suspended indefinitely by his Japanese club after footage appeared to show him striking another man. Former All Black Andy Ellis has been appointed head coach of Japan's Kobelco Steelers, the defending League One champions, his first professional coaching role.
 
 No Warriors or Chiefs fixtures.
 
-Coming up. The Black Caps' first test against Australia continues in Perth. Coalition talks continue in Wellington with no government yet formed. Fire and Emergency warns of continued high fire risk in Hawke's Bay through the weekend.
+Coming up. The Black Caps' first test against Australia continues in Perth. Tropical Cyclone Yani has strengthened to category two and is moving slowly toward Cook Islands waters, with residents urged to remain vigilant.
 
 End of flash.
