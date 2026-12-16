@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "live_source_groups": [
-    "Stuff",
-    "NZME (NZ Herald)",
     "RNZ",
-    "Newsroom",
     "BBC",
-    "BBC Sport",
-    "Al Jazeera",
+    "Stuff",
     "Wall Street Journal (world)",
+    "Al Jazeera",
+    "Newsroom",
+    "BBC Sport",
+    "NZME (NZ Herald)",
     "Institutional (official)",
     "Bay of Plenty (NZME)"
   ]
